@@ -1,0 +1,18 @@
+PROJETO DO SERVIDOR — VERSÃO 2
+
+Como abrir:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+
+Páginas:
+- index.html: início
+- downloads.html: downloads
+- go-live.html: atalho para a plataforma Go Live
+- mural.html: avisos e novidades
+- discord.html: convite do Discord (a configurar)
+- style.css: estilos
+- script.js: menu mobile e ano automático
+
+O link do Go Live já está configurado em go-live.html.
+O nome do site e o convite do Discord podem ser personalizados depois.
+Tecnologias: HTML, CSS e JavaScript puro. Não precisa instalar nada.
