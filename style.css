@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Unbounded:wght@600;900&display=swap");
 /* =========================================================
    1. Variáveis e configuração geral
    ========================================================= */
@@ -300,7 +301,13 @@ h3 {
 /* =========================================================
    9. Ajustes para celulares e telas menores
    ========================================================= */
-@media (max-width: 900px) {\n  .downloads-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n\n@media (max-width: 700px) {
+@media (max-width: 900px) {
+  .downloads-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
   .topbar {
     min-height: 64px;
     padding: 0 7%;
@@ -463,3 +470,265 @@ h3 {
   margin-top: 25px;
 }
 
+
+
+/* =========================================================
+   10. Página Go Live
+   ========================================================= */
+.live-page > .intro {
+  margin-bottom: 30px;
+}
+
+.live-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(260px, 0.85fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.live-section-heading,
+.live-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.live-section-heading {
+  margin-bottom: 16px;
+}
+
+.live-section-heading h2,
+.live-action-card h2 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.live-section-heading p,
+.live-action-card p,
+.live-safety p,
+.local-note,
+.live-disclaimer {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.live-count,
+.live-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 10px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .6px;
+  white-space: nowrap;
+}
+
+.live-empty,
+.live-preview-card,
+.live-action-card,
+.live-safety {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.live-empty {
+  padding: 48px 22px;
+  text-align: center;
+}
+
+.live-empty h3 {
+  margin: 9px 0 6px;
+}
+
+.live-empty p {
+  max-width: 390px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.live-preview-card {
+  overflow: hidden;
+  padding: 17px;
+}
+
+.live-card-heading {
+  margin-bottom: 14px;
+}
+
+.live-card-heading h3 {
+  margin: 7px 0 0;
+}
+
+.local-status {
+  border-color: #66552b;
+  color: #f0c66c;
+}
+
+.local-status span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e7b94f;
+}
+
+#screen-preview {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  aspect-ratio: 16 / 9;
+  border-radius: 7px;
+  background: #080a0e;
+  object-fit: contain;
+}
+
+.local-note {
+  margin-top: 11px;
+}
+
+.live-sidebar {
+  display: grid;
+  gap: 14px;
+}
+
+.live-action-card,
+.live-safety {
+  padding: 21px;
+}
+
+.live-action-card .card-icon {
+  margin-bottom: 13px;
+}
+
+.live-action-card > p:not(.live-feedback) {
+  margin-bottom: 18px;
+}
+
+.live-start-button,
+.live-stop-button {
+  justify-content: center;
+  width: 100%;
+  cursor: pointer;
+  border: 0;
+}
+
+.live-stop-button {
+  background: #8f4148;
+  color: white;
+}
+
+.live-stop-button:hover {
+  background: #a34b53;
+}
+
+.live-feedback {
+  margin: 12px 0 0 !important;
+  font-size: 12px !important;
+}
+
+.live-safety strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.live-disclaimer {
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+.small-button {
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #252b35;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.small-button:hover {
+  background: #303a49;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 800px) {
+  .live-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   TEMA PRETO E BRANCO
+   ========================================================= */
+:root{--bg:#000;--surface:#0a0a0a;--surface-hover:#0a0a0a;--text:#fff;--muted:#a3a3a3;--accent:#fff;--border:#262626;--ease:cubic-bezier(.2,.8,.2,1);--display:"Unbounded","Arial Black",sans-serif}
+html{color-scheme:dark}
+body{font-family:Manrope,Arial,sans-serif;background:#000 radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px) 0 0/26px 26px}
+::selection{background:#fff;color:#000}
+h1,h2,h3,.brand{font-family:var(--display);letter-spacing:-.02em}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+.topbar{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.82);backdrop-filter:blur(14px)}
+.brand-icon{display:inline-block;transition:transform .6s var(--ease)}
+.brand:hover .brand-icon{transform:rotate(180deg) scale(1.2)}
+.nav-links a{position:relative;overflow:hidden;border-radius:99px;border:1px solid transparent;transition:.25s var(--ease)}
+.nav-links a:hover{background:transparent;border-color:#fff;color:#fff;transform:translateY(-2px)}
+.nav-links a.active{background:#fff;color:#000;box-shadow:0 0 22px rgba(255,255,255,.25)}
+.menu-toggle{position:relative;overflow:hidden;width:44px;height:44px;border:1px solid var(--border);border-radius:50%}
+
+.welcome{text-align:center}
+.welcome h1{font-size:clamp(32px,10vw,112px);font-weight:900;line-height:1.3;background:linear-gradient(100deg,#fff 40%,#4a4a4a 50%,#fff 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+
+/* Botões: o preenchimento troca de branco para preto */
+.button,.button-discord,.live-stop-button,.small-button{position:relative;overflow:hidden;border:1px solid #fff;border-radius:99px;background:linear-gradient(90deg,#000 50%,#fff 50%) 100% 0/202% 100%;color:#000;font-family:inherit;font-weight:800;cursor:pointer;transition:background-position .45s var(--ease),color .3s,transform .2s var(--ease),box-shadow .3s}
+.button:hover,.button-discord:hover,.small-button:hover{background:linear-gradient(90deg,#000 50%,#fff 50%) 0 0/202% 100%;color:#fff;filter:none;transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,255,255,.18)}
+.live-stop-button,.small-button{background:linear-gradient(90deg,#fff 50%,#000 50%) 100% 0/202% 100%;color:#fff}
+.live-stop-button:hover,.small-button:hover{background:linear-gradient(90deg,#fff 50%,#000 50%) 0 0/202% 100%;color:#000}
+.button:active,.small-button:active{transform:scale(.95)}
+.button>span:not(.ripple){transition:transform .3s var(--ease)}
+.button:hover>span:not(.ripple){transform:translate(4px,-4px)}
+
+/* Cartões com luz que acompanha o mouse */
+.feature-card,.download-card,.empty-state,.live-empty,.live-preview-card,.live-action-card,.live-safety{border-color:var(--border);border-radius:20px;background:radial-gradient(280px at var(--x,50%) var(--y,-60%),rgba(255,255,255,.13),transparent 70%),#0a0a0a;transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
+.feature-card{position:relative;overflow:hidden;padding:28px}
+.feature-card:hover,.download-card:hover{transform:translateY(-6px);border-color:#fff;background:radial-gradient(280px at var(--x,50%) var(--y,0),rgba(255,255,255,.16),transparent 70%),#0a0a0a;box-shadow:0 18px 50px rgba(255,255,255,.1)}
+.empty-state:hover,.live-empty:hover,.live-action-card:hover,.live-safety:hover{border-color:#737373}
+.card-icon,.download-icon{background:#000;border:1px solid #525252;border-radius:50%;width:46px;height:46px;transition:.45s var(--ease)}
+:is(.feature-card,.download-card,.live-action-card):hover :is(.card-icon,.download-icon){background:#fff;color:#000;transform:rotate(360deg) scale(1.1)}
+.card-link{display:inline-block;padding:8px 15px;border:1px solid #525252;border-radius:99px;transition:.3s var(--ease)}
+.feature-card:hover .card-link{background:#fff;border-color:#fff;color:#000;transform:translateX(6px)}
+
+.tag-list{display:flex;flex-wrap:wrap;gap:10px}
+.tag{padding:10px 18px;border:1px solid #525252;border-radius:99px;background:#000;transition:.25s var(--ease)}
+.tag:hover{background:#fff;color:#000;transform:translateY(-4px) rotate(-2deg)}
+.empty-icon{display:inline-block;animation:float 3s ease-in-out infinite}
+.local-status{border-color:#fff;color:#fff}
+.local-status span{background:#fff;animation:pulse 1.4s infinite}
+#screen-preview{background:#000;border:1px solid var(--border);border-radius:14px}
+.footer{color:var(--muted);background:#000}
+
+.ripple{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;animation:ripple .6s ease-out forwards}
+
+/* Entrada da página */
+.welcome,.page-content>*,.card-grid>*{animation:enter .7s var(--ease) backwards}
+.welcome h1{animation:shine 6s linear infinite}
+.card-grid>:nth-child(2),.page-content>:nth-child(2){animation-delay:.08s}
+.card-grid>:nth-child(3),.page-content>:nth-child(3){animation-delay:.16s}
+.card-grid>:nth-child(4),.page-content>:nth-child(4){animation-delay:.24s}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes pulse{50%{opacity:.2}}
+@keyframes ripple{to{transform:scale(14);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

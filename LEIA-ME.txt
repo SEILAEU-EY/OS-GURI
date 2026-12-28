@@ -1,18 +1,28 @@
-PROJETO DO SERVIDOR — VERSÃO 2
+PROJETO DO SERVIDOR — VERSÃO ATUALIZADA
 
 Como abrir:
 1. Extraia o ZIP.
 2. Abra index.html no navegador.
 
-Páginas:
+Páginas principais:
 - index.html: início
 - downloads.html: downloads
-- go-live.html: atalho para a plataforma Go Live
-- mural.html: avisos e novidades
-- discord.html: convite do Discord (a configurar)
+- go-live.html: interface inicial do Go Live
+- tutoriais.html: tutoriais em vídeo
+- discord.html: convite do Discord
 - style.css: estilos
-- script.js: menu mobile e ano automático
+- script.js: menu, ano automático e prévia local da captura de tela
 
-O link do Go Live já está configurado em go-live.html.
-O nome do site e o convite do Discord podem ser personalizados depois.
-Tecnologias: HTML, CSS e JavaScript puro. Não precisa instalar nada.
+GO LIVE — IMPORTANTE:
+A página já permite abrir uma prévia da tela escolhida pelo usuário, com autorização do navegador,
+e encerrar essa prévia. Também possui controle de tela cheia.
+
+Esta etapa ainda NÃO transmite para outras pessoas. A lista compartilhada de transmissões,
+a visualização remota e várias transmissões simultâneas dependem de um backend e de um
+servidor de mídia (SFU), que ainda precisam ser configurados e hospedados separadamente.
+O GitHub Pages hospeda apenas os arquivos estáticos do site.
+
+Para testar a captura de tela, publique a página em HTTPS (por exemplo, GitHub Pages)
+e use um navegador atualizado. O navegador sempre pedirá autorização para compartilhar.
+
+Tecnologias: HTML, CSS e JavaScript puro.

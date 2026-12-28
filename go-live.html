@@ -3,27 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Central do nosso grupo de amigos.">
-  <title>Go Live | É OS GURI</title>
+  <meta name="description" content="Assista e compartilhe transmissões de tela do grupo.">
+  <title>Go Live | Nosso espaço</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-icon">✦</span><span>É OS GURI</span></a>
+    <a class="brand" href="index.html"><span class="brand-icon">✦</span><span>NOME DO SITE</span></a>
     <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <nav class="nav-links" aria-label="Navegação principal">
-      <a href="index.html">Início</a> <a href="downloads.html">Downloads</a> <a href="go-live.html" class="active" aria-current="page">Go Live</a> <a href="tutoriais.html">Tutoriais</a> <a href="discord.html">Discord</a>
+      <a href="index.html">Início</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="go-live.html" class="active" aria-current="page">Go Live</a>
+      <a href="tutoriais.html">Tutoriais</a>
+      <a href="discord.html">Discord</a>
     </nav>
   </header>
-  <main class="container page-content">
-    
-<p class="eyebrow">TRANSMISSÕES</p><h1>Go Live</h1>
-<div class="empty-state">
-  <span class="empty-icon">◉</span><h2>Assistir às transmissões</h2>
-  <p>O Go Live abre em uma nova aba do navegador.</p>
-  <a class="button" href="https://golive.nemtudo.me/watch/priv-1234-885804" target="_blank" rel="noopener noreferrer">Abrir Go Live <span>↗</span></a>
-</div>
 
+  <main class="container page-content live-page">
+    <p class="eyebrow">TRANSMISSÕES DA GALERA</p>
+    <h1>Go Live</h1>
+    <p class="intro">Escolha uma transmissão para assistir ou compartilhe sua própria tela.</p>
+
+    <section class="live-layout" aria-label="Área de transmissões">
+      <div class="live-main">
+        <div class="live-section-heading">
+          <div>
+            <h2>Transmissões disponíveis</h2>
+            <p>As transmissões ao vivo aparecerão aqui.</p>
+          </div>
+          <span class="live-count" id="live-count">0 AO VIVO</span>
+        </div>
+
+        <div class="live-empty" id="live-empty">
+          <span class="empty-icon">◉</span>
+          <h3>Ninguém está transmitindo agora</h3>
+          <p>Quando alguém iniciar uma transmissão, ela poderá aparecer nesta lista.</p>
+        </div>
+
+        <article class="live-preview-card" id="local-stream-card" hidden>
+          <div class="live-card-heading">
+            <div>
+              <span class="live-status local-status"><span></span> PRÉVIA LOCAL</span>
+              <h3>Sua tela</h3>
+            </div>
+            <button class="small-button" id="fullscreen-button" type="button">Maximizar ⛶</button>
+          </div>
+          <video id="screen-preview" autoplay muted playsinline></video>
+          <p class="local-note">Esta é apenas uma prévia neste navegador. Outras pessoas ainda não conseguem assistir.</p>
+        </article>
+      </div>
+
+      <aside class="live-sidebar">
+        <div class="live-action-card">
+          <span class="card-icon">▣</span>
+          <h2>Compartilhar sua tela</h2>
+          <p>Escolha uma tela ou janela. O navegador pedirá sua autorização antes de começar.</p>
+          <button class="button live-start-button" id="start-share" type="button">Compartilhar tela <span>↗</span></button>
+          <button class="button live-stop-button" id="stop-share" type="button" hidden>Encerrar prévia</button>
+          <p class="live-feedback" id="share-feedback" role="status">A prévia é local e não será enviada para outras pessoas.</p>
+        </div>
+        <div class="live-safety">
+          <strong>Antes de compartilhar</strong>
+          <p>Feche conversas, documentos e abas com informações pessoais. Confira o que aparece na tela antes de confirmar no navegador.</p>
+        </div>
+      </aside>
+    </section>
+
+    <p class="live-disclaimer">Versão inicial da interface: a lista compartilhada e a transmissão para outros usuários ainda precisam de um servidor de mídia e sinalização.</p>
   </main>
   <script src="script.js"></script>
 </body>
